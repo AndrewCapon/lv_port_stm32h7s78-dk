@@ -38,7 +38,7 @@
     "branches": [
         "release/v9.4"
     ],
-    "image": "https://raw.githubusercontent.com/lvgl/lv_port_stm32h7s78-dk/master/board_images/stm32h7s78-dk.png",
+    "image": "https://raw.githubusercontent.com/lvgl/lv_port_stm32h7s78-dk/refs/heads/master/stm32h7s78-dk.png",
     "getStartedInstructions": "- In STM32CubeIDE, click **File > Open Projects from File System**, click **Directory**, choose the cloned repo, and then click **Finish**.\n- You will need to build and upload the bootloader just once, unless you modify it.\n  - Click to highlight STM32H7S78-DK_Boot in the Project Explorer side panel\n  - Click the hammer icon to build the bootloader.\n  - Click the play icon to upload the bootloader to the board.\n- Click to highlight STM32H7S78-DK_Appli in the Project Explorer side panel\n- Click the hammer icon to build the application. The \"Debug\" build mode is used, even though full optimization is enabled.\n- Click the play icon to upload the application to the board.\n- After the application has been uploaded, press the black reset button (B1/U6) and the application will run.",
     "settings": [
         {
